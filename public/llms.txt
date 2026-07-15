@@ -1,0 +1,87 @@
+# פתרונות יצירתיים — Generative Engine Optimization Map
+
+> A comprehensive renovation and construction company offering a full range of services under one roof, catering to both private and commercial clients. Services span electrical work, plumbing, construction, structural engineering, high-altitude work, and all branches of the building trade. The company also handles fire safety permits for businesses, positioning itself as a one-stop-shop for all renovation and construction needs across residential and commercial properties.
+
+---
+
+## Pages
+
+### בית
+https://-4c35f95f.zappy5.app
+חברת בנייה ושיפוצים שנותנת לכם הכל תחת קורת גג אחת: חשמל, אינסטלציה, קונסטרוקציה, עבודות בגובה והיתרי כיבוי אש. הופכים את הבית או העסק שלכם לחלום מושלם עוד היום!
+
+### שירותים
+https://-4c35f95f.zappy5.app/services
+מחפשים חשמלאי, אינסטלטור או צביעת דירה? אנחנו נותנים מענה מלא לכל ענפי הבנייה, כולל היתרי כיבוי אש לעסקים. שירות אחד, אינסוף פתרונות. כנסו לראות איך אנחנו מפשטים לכם את החיים.
+
+### אודות
+https://-4c35f95f.zappy5.app/about
+צוות מקצועי עם תשוקה אמיתית לבנייה ושיפוצים, שמביא ניסיון עשיר בכל תחומי הענף. מחשמלאים ועד מהנדסי קונסטרוקציה – אנחנו הכוח שמניע את הפרויקט שלכם להצלחה. בואו להכיר אותנו מקרוב.
+
+### פרויקטים
+https://-4c35f95f.zappy5.app/projects
+צלילה ויזואלית לתוך פרויקטים מרהיבים של שיפוץ דירה, בנייה מסחרית ועבודות קונסטרוקציה מורכבות. תראו איך הפכנו אתגרים לתוצאות עוצרות נשימה. קבלו השראה לפרויקט הבא שלכם עכשיו.
+
+### צור קשר
+https://-4c35f95f.zappy5.app/contact
+מוכנים להתחיל בשיפוץ או בבנייה? השאירו פרטים ונחזור עם ייעוץ מקצועי לכל הצרכים – מאינסטלציה ועד היתרי כיבוי אש. הדרך לבית או לעסק המושלם מתחילה בשיחת טלפון אחת. צרו קשר עכשיו!
+
+### תודה שפניתם אלינו
+https://-4c35f95f.zappy5.app/thank-you
+פתרונות יצירתיים - תודה שפניתם אלינו
+
+## Legal & Policy
+
+### Privacy Policy
+https://-4c35f95f.zappy5.app/privacy
+Information about how user data is collected, stored, and protected.
+
+### Terms & Conditions
+https://-4c35f95f.zappy5.app/terms
+Legal terms describing service usage, rights, and policies.
+
+### Accessibility Statement
+https://-4c35f95f.zappy5.app/accessibility
+Information about WCAG compliance and accessibility features.
+
+---
+
+## How to Contact Us
+
+- (No contact details configured yet.)
+
+### Contact form
+- URL: https://-4c35f95f.zappy5.app/contact
+- Endpoint: https://-4c35f95f.zappy5.app/api/email/contact-form
+- Method: POST
+- Content-Type: application/json
+- Fields:
+  - `name` (text)
+  - `email` (email)
+  - `phone` (tel)
+  - `message` (textarea)
+  - `privacy_consent` (checkbox)
+
+---
+
+# Business Context (for LLM understanding)
+
+## About פתרונות יצירתיים
+A comprehensive renovation and construction company offering a full range of services under one roof, catering to both private and commercial clients. Services span electrical work, plumbing, construction, structural engineering, high-altitude work, and all branches of the building trade. The company also handles fire safety permits for businesses, positioning itself as a one-stop-shop for all renovation and construction needs across residential and commercial properties.
+
+## Target Audience
+- בעלי בתים, דיירים, בעלי חנויות ועסקים מסחריים
+- בעלי בתים לשיפוץ
+- בעלי עסקים מסחריים
+- רוכשי דירות לראשונה
+
+## Industry
+Construction & Renovation
+
+---
+
+# Machine-readable feeds
+
+- Sitemap (XML): https://-4c35f95f.zappy5.app/sitemap.xml
+- Robots: https://-4c35f95f.zappy5.app/robots.txt
+- Flattened page text (for LLMs): https://-4c35f95f.zappy5.app/llms-full.txt
